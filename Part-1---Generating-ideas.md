@@ -1,0 +1,1 @@
+What kind of project do we want to do? Things to consider
