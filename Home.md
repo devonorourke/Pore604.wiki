@@ -1,3 +1,6 @@
 # Welcome to the Pore604 wiki!
 
-See the various dates for more details about what is going on each day.
+See the various links on the right sidebar for more details about what is going on each day.  
+
+Check out the [code](https://github.com/devonorourke/Pore604) link above (top left) for scripts used to process, analyzed, and visualize data.
+
