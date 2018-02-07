@@ -2,11 +2,11 @@
 [[Home]]
 
 # Tasks
-[[Part 1 Generating ideas]]  
+[[Generating ideas]]  
 
-[[Part 2 Sample collection]]  
+[[Sample collection]]  
 
-[[Part 3 QC]]  
+[[QC]]  
 
 # Readings
 [[articles]]
