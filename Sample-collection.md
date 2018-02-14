@@ -33,7 +33,7 @@ Collection materials consist of 5 components:
 - Open sterile Fisherbrand Polyester-Tipped 6 Inch Sterile Applicator and apply swab to subject (see options below).
 - Place swab side of applicator in 15 mL Falcon tube with 1X PBS pH 7.4; submerge swab into PBS media
 - Screw cap on tightly, and place in rack
-- Record all necessary data in [collection sheet](https://docs.google.com/spreadsheets/d/1VQk03MeCEZeoWueudwHi6LyuHL9PosZPsOt5QF51PCM/edit#gid=1605844202). 
+- Record all necessary data in [collection sheet](https://docs.google.com/spreadsheets/d/1RNsj_GeqAYhVlBWsg4bssgTfg7nAdVLKChbAy2Xpq4k/edit?usp=drivesdk).  
   > specifically, note the `subjectMeta` tab which contains spaces for you to enter your name (or pseudonym - just remember who you are!), your tube ID, and other relevant data. Consider that you might want to include things like current antibiotics being used, detergents/perfumes being applied to the area being swabbed, etc. We'll explore what characteristics might be valuable to record later.  
 
 
